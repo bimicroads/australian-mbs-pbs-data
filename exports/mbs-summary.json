@@ -1,0 +1,65 @@
+[
+  {
+    "category_name": "Therapeutic Procedures",
+    "item_count": 3388,
+    "min_fee": 22.55,
+    "max_fee": 9999.95,
+    "avg_fee": 941.32
+  },
+  {
+    "category_name": "Pathology",
+    "item_count": 619,
+    "min_fee": 1.6,
+    "max_fee": 3300.0,
+    "avg_fee": 227.74
+  },
+  {
+    "category_name": "Professional Attendances",
+    "item_count": 598,
+    "min_fee": 8.5,
+    "max_fee": 1003.65,
+    "avg_fee": 143.04
+  },
+  {
+    "category_name": "Diagnostic Imaging",
+    "item_count": 542,
+    "min_fee": 8.05,
+    "max_fee": 4971.6,
+    "avg_fee": 397.78
+  },
+  {
+    "category_name": "Miscellaneous",
+    "item_count": 288,
+    "min_fee": 8.6,
+    "max_fee": 1757.65,
+    "avg_fee": 108.87
+  },
+  {
+    "category_name": "Oral & Maxillofacial",
+    "item_count": 227,
+    "min_fee": 27.45,
+    "max_fee": 3046.65,
+    "avg_fee": 559.98
+  },
+  {
+    "category_name": "Diagnostic Procedures & Investigations",
+    "item_count": 137,
+    "min_fee": 21.45,
+    "max_fee": 2791.5,
+    "avg_fee": 263.29
+  },
+  {
+    "category_name": "Chronic Disease Management",
+    "item_count": 76,
+    "min_fee": 10.55,
+    "max_fee": 505.7,
+    "avg_fee": 159.51
+  },
+  {
+    "category_name": "Cleft Lip & Palate",
+    "item_count": 46,
+    "min_fee": 31.9,
+    "max_fee": 1924.45,
+    "avg_fee": 448.9
+  }
+]

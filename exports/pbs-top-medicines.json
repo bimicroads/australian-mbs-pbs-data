@@ -1,0 +1,702 @@
+[
+  {
+    "drug_name": "Adalimumab",
+    "item_count": 275,
+    "brands": "Hadlima; Amgevita; Hyrimoz,Hyrimoz; Hadlima; Amgevita; Abrilada,Amgevita,Humira; Yuflyma; Hadlima; Hyrimoz,Humira,Humira; Yuflyma,Humira; Yuflyma; Hyrimoz",
+    "copayment": "25.00",
+    "atc_category": "adalimumab"
+  },
+  {
+    "drug_name": "Infliximab",
+    "item_count": 97,
+    "brands": "Inflectra; Renflexis; Remicade; Ixifi; Remsima,Remsima SC",
+    "copayment": "25.00",
+    "atc_category": "infliximab"
+  },
+  {
+    "drug_name": "Lenalidomide",
+    "item_count": 90,
+    "brands": "Lenalidomide Dr.Reddy''s; Lenalidomide Sandoz; Lenalide; Revlimid,Lenalidomide Dr.Reddy''s; Lenalide; Lenalidomide Sandoz; Revlimid,Lenalide; Lenalidomide Sandoz",
+    "copayment": "25.00",
+    "atc_category": "lenalidomide"
+  },
+  {
+    "drug_name": "Tocilizumab",
+    "item_count": 90,
+    "brands": "Actemra,Actemra Subcutaneous Injection,Actemra ACTPen",
+    "copayment": "25.00",
+    "atc_category": "tocilizumab"
+  },
+  {
+    "drug_name": "Imatinib",
+    "item_count": 82,
+    "brands": "IMATINIB-DRLA; ARX-IMATINIB,IMATINIB-DRLA; Imatinib GH; ARX-IMATINIB,Glivec; IMATINIB RBX; Imatinib-Teva; Gilmat; Imatinib Sandoz,Imatab",
+    "copayment": "25.00",
+    "atc_category": "imatinib"
+  },
+  {
+    "drug_name": "Morphine",
+    "item_count": 75,
+    "brands": "Morphine Juno,Kapanol,Anamorph,MS Contin,Ordine 10,MS Mono,MORPHINE SULFATE 10 mg/1 mL MEDSURGE,MORPHINE SULFATE 30 mg/1 mL MEDSURGE,MORPHINE SULFATE 15 mg/1 mL MEDSURGE,Ordine 5,Ordine 2,Sevredol",
+    "copayment": "25.00",
+    "atc_category": "morphine"
+  },
+  {
+    "drug_name": "Somatropin",
+    "item_count": 71,
+    "brands": "Genotropin GoQuick,Scitropin A; Omnitrope Surepal 5,Genotropin MiniQuick,SciTropin A; Omnitrope Surepal 10,Saizen,Omnitrope Surepal 15",
+    "copayment": "25.00",
+    "atc_category": "somatropin"
+  },
+  {
+    "drug_name": "Etanercept",
+    "item_count": 65,
+    "brands": "Enbrel,Brenzys; Erelzi; Nepexto; Enbrel,Brenzys; Erelzi; Enbrel; Nepexto",
+    "copayment": "25.00",
+    "atc_category": "etanercept"
+  },
+  {
+    "drug_name": "Omalizumab",
+    "item_count": 62,
+    "brands": "Omlyclo,Xolair; Omlyclo,Xolair",
+    "copayment": "25.00",
+    "atc_category": "omalizumab"
+  },
+  {
+    "drug_name": "Atezolizumab",
+    "item_count": 48,
+    "brands": "Tecentriq,Tecentriq SC",
+    "copayment": "25.00",
+    "atc_category": "atezolizumab"
+  },
+  {
+    "drug_name": "Mesalazine",
+    "item_count": 44,
+    "brands": "Pentasa,Salofalk,Asacol,MESALZ; Mesalazine 1.2 TAKEDA; MEZTAS; Mezavant,Mesasal",
+    "copayment": "25.00",
+    "atc_category": "mesalazine"
+  },
+  {
+    "drug_name": "Onasemnogene abeparvovec",
+    "item_count": 44,
+    "brands": "Zolgensma",
+    "copayment": "25.00",
+    "atc_category": "onasemnogene abeparvovec"
+  },
+  {
+    "drug_name": "Pembrolizumab",
+    "item_count": 42,
+    "brands": "Keytruda",
+    "copayment": "25.00",
+    "atc_category": "pembrolizumab"
+  },
+  {
+    "drug_name": "Ustekinumab",
+    "item_count": 40,
+    "brands": "Stelara,Stelara; Steqeyma,Steqeyma",
+    "copayment": "25.00",
+    "atc_category": "ustekinumab"
+  },
+  {
+    "drug_name": "Deferasirox",
+    "item_count": 36,
+    "brands": "Deferasirox Juno; Pharmacor Deferasirox,Jadenu; Eferas; Pharmacor Deferasirox FC; Deferasirox ARX; DEFERASIROX-TEVA",
+    "copayment": "25.00",
+    "atc_category": "deferasirox"
+  },
+  {
+    "drug_name": "Dupilumab",
+    "item_count": 36,
+    "brands": "Dupixent",
+    "copayment": "25.00",
+    "atc_category": "dupilumab"
+  },
+  {
+    "drug_name": "Ravulizumab",
+    "item_count": 36,
+    "brands": "Ultomiris",
+    "copayment": "25.00",
+    "atc_category": "ravulizumab"
+  },
+  {
+    "drug_name": "Tacrolimus",
+    "item_count": 36,
+    "brands": "Tacrolimus Sandoz,ADVAGRAF XL; Tacrolimus XR Sandoz,Prograf; Tacrolimus Sandoz; Pharmacor Tacrolimus 0.5; Pacrolim; Tacrograf,Prograf; Tacrolimus Sandoz; Pharmacor Tacrolimus 5; Tacrograf,Prograf; Tacrolimus Sandoz; Pharmacor Tacrolimus 1; Pacrolim; Tacrograf",
+    "copayment": "25.00",
+    "atc_category": "tacrolimus"
+  },
+  {
+    "drug_name": "Fentanyl",
+    "item_count": 35,
+    "brands": "Abstral,Fentora,Fentanyl Sandoz; APO-Fentanyl,Actiq",
+    "copayment": "25.00",
+    "atc_category": "fentanyl"
+  },
+  {
+    "drug_name": "Everolimus",
+    "item_count": 34,
+    "brands": "Afinitor,Everocan; Certican",
+    "copayment": "25.00",
+    "atc_category": "everolimus"
+  },
+  {
+    "drug_name": "Risdiplam",
+    "item_count": 34,
+    "brands": "Evrysdi",
+    "copayment": "25.00",
+    "atc_category": "risdiplam"
+  },
+  {
+    "drug_name": "Aflibercept",
+    "item_count": 32,
+    "brands": "Eylea,Afqlir",
+    "copayment": "25.00",
+    "atc_category": "aflibercept"
+  },
+  {
+    "drug_name": "Secukinumab",
+    "item_count": 32,
+    "brands": "Cosentyx",
+    "copayment": "25.00",
+    "atc_category": "secukinumab"
+  },
+  {
+    "drug_name": "Budesonide + formoterol",
+    "item_count": 30,
+    "brands": "Symbicort Rapihaler 100/3; Rilast RAPIHALER 100/3,Symbicort Rapihaler 200/6; Rilast RAPIHALER 200/6; Cipla Budesonide + Formoterol 200/6,Symbicort Turbuhaler 100/6",
+    "copayment": "25.00",
+    "atc_category": "formoterol and budesonide"
+  },
+  {
+    "drug_name": "Darbepoetin alfa",
+    "item_count": 30,
+    "brands": "Aranesp,Aranesp SureClick",
+    "copayment": "25.00",
+    "atc_category": "darbepoetin alfa"
+  },
+  {
+    "drug_name": "Oxycodone",
+    "item_count": 29,
+    "brands": "Oxycodone BNM; OxyNorm,OxyNorm; Oxycodone BNM,Oxycodone Sandoz; OxyContin,OxyContin,ENDONE; Oxycodone Viatris; Mayne Pharma Oxycodone IR; Oxyndone,Proladone,OxyNorm Liquid 1mg/mL",
+    "copayment": "25.00",
+    "atc_category": "oxycodone"
+  },
+  {
+    "drug_name": "Daratumumab",
+    "item_count": 28,
+    "brands": "Darzalex,Darzalex SC",
+    "copayment": "25.00",
+    "atc_category": "daratumumab"
+  },
+  {
+    "drug_name": "Dasatinib",
+    "item_count": 28,
+    "brands": "DASATINIB-TEVA; Dasatinib Dr.Reddy''s; Dasatinib ARX; Dasatinib SUN; Dasatinib Viatris",
+    "copayment": "25.00",
+    "atc_category": "dasatinib"
+  },
+  {
+    "drug_name": "Buprenorphine",
+    "item_count": 27,
+    "brands": "Norspan; Bupredermal; Buprenorphine Sandoz,Norspan; Buprenorphine Sandoz; Bupredermal; B-Patch,Bupredermal; Buprenorphine Sandoz; B-Patch; Norspan,Buvidal Weekly,Buvidal Monthly,Subutex,Sublocade",
+    "copayment": "25.00",
+    "atc_category": "buprenorphine"
+  },
+  {
+    "drug_name": "Omeprazole",
+    "item_count": 27,
+    "brands": "Losec Tablets; Acimax Tablets; Omepral; Omeprazole Sandoz,OMEPRAZOLE CAPS WGR; Maxor; Probitor; APO-Omeprazole; Pharmacor Omeprazole 20,Maxor EC Tabs; OMEPRAZOLE-WGR; APO-Omeprazole; Ozmep,Losec Tablets",
+    "copayment": "25.00",
+    "atc_category": "omeprazole"
+  },
+  {
+    "drug_name": "Certolizumab pegol",
+    "item_count": 26,
+    "brands": "Cimzia",
+    "copayment": "25.00",
+    "atc_category": "certolizumab pegol"
+  },
+  {
+    "drug_name": "Esomeprazole",
+    "item_count": 26,
+    "brands": "Noxicid Caps,Esomeprazole RBX; Esomeprazole GxP; Nexole; Esomeprazole GH; Nexazole",
+    "copayment": "25.00",
+    "atc_category": "esomeprazole"
+  },
+  {
+    "drug_name": "Estradiol",
+    "item_count": 26,
+    "brands": "Vagifem Low; Estro-Pess,Progynova,Zumenon,Sandrena,Estramon (Germany, Sandoz),Estrogel,Estraderm MX 50,Estraderm MX 25,Estraderm MX 100,Estradot 25,Estradot 37.5,Estradot 50,Estradot 75,Estradot 100",
+    "copayment": "25.00",
+    "atc_category": "estradiol"
+  },
+  {
+    "drug_name": "Doxycycline",
+    "item_count": 25,
+    "brands": "Doxylin 100; Doxsig; APX-Doxycycline; DOXYCYCLINE-WGR,Mayne Pharma Doxycycline; Doryx,Doxycycline Sandoz; Blooms The Chemist Doxycycline,Doxsig; APX-Doxycycline; DOXYCYCLINE-WGR; Doxylin 50,Doxycycline Sandoz",
+    "copayment": "25.00",
+    "atc_category": "doxycycline"
+  },
+  {
+    "drug_name": "Hydromorphone",
+    "item_count": 25,
+    "brands": "Dilaudid,Dilaudid; HYDROMORPHONE JUNO; MEDSURGE HYDROMORPHONE 2 mg/1 mL; Hydromorphone-hameln,Dilaudid-HP; HYDROMORPHONE JUNO-HP; MEDSURGE HYDROMORPHONE HP 10 mg/1 mL; Hydromorphone-hameln-HP,Hikma",
+    "copayment": "25.00",
+    "atc_category": "hydromorphone"
+  },
+  {
+    "drug_name": "Lacosamide",
+    "item_count": 25,
+    "brands": "Lacosamide ARX; Lacosam; Lacosamide Lupin; Lacosamide Sandoz; Vimcosa,Vimpat; LACOMED,Lacosamide Sandoz; Vimcosa; LACOMED; Vimpat; Lacosamide ARX",
+    "copayment": "25.00",
+    "atc_category": "lacosamide"
+  },
+  {
+    "drug_name": "Methylprednisolone",
+    "item_count": 25,
+    "brands": "Advantan,Advantan; Supriad Cream,Advantan; Supriad Ointment; Metvant,Advantan (Fatty); Tanilone (Fatty); Supriad Fatty Ointment; Metvant (Fatty),Depo-Nisolone; Depo-Medrol",
+    "copayment": "25.00",
+    "atc_category": "methylprednisolone aceponate"
+  },
+  {
+    "drug_name": "Apomorphine",
+    "item_count": 24,
+    "brands": "Movapo PFS,Apomine Solution for Infusion; MOVAPO POD,Movapo Pen; Apomine Intermittent,Movapo",
+    "copayment": "25.00",
+    "atc_category": "apomorphine"
+  },
+  {
+    "drug_name": "Ciclosporin",
+    "item_count": 24,
+    "brands": "Ikervis,Cequa,Neoral 25; APO-Ciclosporin; CICLOSPORIN-WGR,Neoral 50; APO-Ciclosporin; CICLOSPORIN-WGR,Neoral 100; APO-Ciclosporin; CICLOSPORIN-WGR,Neoral 10,Neoral,Sandimmun",
+    "copayment": "25.00",
+    "atc_category": "ciclosporin"
+  },
+  {
+    "drug_name": "Methylphenidate",
+    "item_count": 24,
+    "brands": "Ritalin LA; Rubifen LA; ATTORA LA,Methylphenidate XR ARX; METHYLPHENIDATE-TEVA XR; Concerta; Methylphenidate Sandoz XR,Rubifen LA; Ritalin LA; ATTORA LA,Atenza (Spain),Artige; Ritalin 10; Rinidate",
+    "copayment": "25.00",
+    "atc_category": "methylphenidate"
+  },
+  {
+    "drug_name": "Octreotide",
+    "item_count": 24,
+    "brands": "Sandostatin LAR,Octreotide Acetate Omega (Canada),Octreotide Acetate Omega (Canada); Sandostatin 0.5; Octreotide (SUN); Octreotide GH,Sandostatin 0.05; Octreotide (SUN); Octreotide GH,Sandostatin 0.1; Octreotide (SUN); Octreotide GH",
+    "copayment": "25.00",
+    "atc_category": "octreotide"
+  },
+  {
+    "drug_name": "Odevixibat",
+    "item_count": 24,
+    "brands": "Bylvay",
+    "copayment": "25.00",
+    "atc_category": "odevixibat"
+  },
+  {
+    "drug_name": "Sunitinib",
+    "item_count": 24,
+    "brands": "Sunitinib Sandoz; Sutent,Sunitinib Sandoz; ARX-Sunitinib; Sutent,Sutent; Sunitinib Sandoz; ARX-Sunitinib",
+    "copayment": "25.00",
+    "atc_category": "sunitinib"
+  },
+  {
+    "drug_name": "Upadacitinib",
+    "item_count": 24,
+    "brands": "Rinvoq",
+    "copayment": "25.00",
+    "atc_category": "upadacitinib"
+  },
+  {
+    "drug_name": "Brentuximab vedotin",
+    "item_count": 22,
+    "brands": "Adcetris",
+    "copayment": "25.00",
+    "atc_category": "brentuximab vedotin"
+  },
+  {
+    "drug_name": "Olaparib",
+    "item_count": 22,
+    "brands": "Lynparza",
+    "copayment": "25.00",
+    "atc_category": "olaparib"
+  },
+  {
+    "drug_name": "Perampanel",
+    "item_count": 22,
+    "brands": "Fycompa",
+    "copayment": "25.00",
+    "atc_category": "perampanel"
+  },
+  {
+    "drug_name": "Ruxolitinib",
+    "item_count": 22,
+    "brands": "Jakavi",
+    "copayment": "25.00",
+    "atc_category": "ruxolitinib"
+  },
+  {
+    "drug_name": "Trastuzumab",
+    "item_count": 22,
+    "brands": "Ogivri; Herzuma; Trazimera,Herceptin SC",
+    "copayment": "25.00",
+    "atc_category": "trastuzumab"
+  },
+  {
+    "drug_name": "Golimumab",
+    "item_count": 21,
+    "brands": "Simponi",
+    "copayment": "25.00",
+    "atc_category": "golimumab"
+  },
+  {
+    "drug_name": "Methotrexate",
+    "item_count": 21,
+    "brands": "Trexject,DBL Methotrexate,Methoblastin; Chexate; ARX-Methotrexate,Chexate; ARX-Methotrexate; Methoblastin,Methotrexate Ebewe",
+    "copayment": "25.00",
+    "atc_category": "methotrexate"
+  },
+  {
+    "drug_name": "Pramipexole",
+    "item_count": 21,
+    "brands": "SIMIPEX XR; Sifrol ER,Simpral; APO-Pramipexole; Sifrol; Simipex 0.25,Simpral; APO-Pramipexole; Sifrol; Simipex 1,Simpral; APO-Pramipexole; Sifrol; Simipex 0.125",
+    "copayment": "25.00",
+    "atc_category": "pramipexole"
+  },
+  {
+    "drug_name": "Risperidone",
+    "item_count": 21,
+    "brands": "APO-Risperidone; Rispa; Rixadone; Ozidal; Risperidone Sandoz,Risperdal; Rixadone; Risperidone Lupin,Risvan,APO-Risperidone; Rispa; Rixadone; Risperidone Sandoz; Rispernia,Risperdal Consta",
+    "copayment": "25.00",
+    "atc_category": "risperidone"
+  },
+  {
+    "drug_name": "Epoetin alfa",
+    "item_count": 20,
+    "brands": "Eprex 20,000,Eprex 1000,Eprex 5000,Eprex 6000,Eprex 8000,Eprex 40,000,Eprex 2000,Eprex 3000,Eprex 4000,Eprex 10000",
+    "copayment": "25.00",
+    "atc_category": "erythropoietin"
+  },
+  {
+    "drug_name": "Follitropin alfa",
+    "item_count": 20,
+    "brands": "Bemfola,Ovaleap; Gonal-f Pen",
+    "copayment": "25.00",
+    "atc_category": "follitropin alfa"
+  },
+  {
+    "drug_name": "Ivacaftor",
+    "item_count": 20,
+    "brands": "Kalydeco",
+    "copayment": "25.00",
+    "atc_category": "ivacaftor"
+  },
+  {
+    "drug_name": "Lamotrigine",
+    "item_count": 20,
+    "brands": "Lamictal; Reedos 25; Logem; LAMITAN; Lamotrigine GH,Lamictal; Reedos 200; Logem; LAMITAN; Lamotrigine GH,Lamictal; Reedos 50; Logem; LAMITAN; Lamotrigine GH,Lamictal,Lamictal; Reedos 100; Logem; LAMITAN; Lamotrigine GH",
+    "copayment": "25.00",
+    "atc_category": "lamotrigine"
+  },
+  {
+    "drug_name": "Mycophenolate",
+    "item_count": 20,
+    "brands": "Mycophenolic Acid ARX; Myfortic,APO-Mycophenolate; Mycophenolate Sandoz; Pharmacor Mycophenolate 250,Mycophenolate Sandoz; Ceptolate; Pharmacor Mycophenolate 500; Mycophenolate GH; ARX-MYCOPHENOLATE,CellCept; Pharmacor Mycophenolate",
+    "copayment": "25.00",
+    "atc_category": "mycophenolic acid"
+  },
+  {
+    "drug_name": "Riociguat",
+    "item_count": 20,
+    "brands": "Adempas",
+    "copayment": "25.00",
+    "atc_category": "riociguat"
+  },
+  {
+    "drug_name": "Selexipag",
+    "item_count": 20,
+    "brands": "Uptravi",
+    "copayment": "25.00",
+    "atc_category": "Antihypertensives for pulmonary arterial hypertension"
+  },
+  {
+    "drug_name": "Ibrutinib",
+    "item_count": 19,
+    "brands": "Imbruvica",
+    "copayment": "25.00",
+    "atc_category": "ibrutinib"
+  },
+  {
+    "drug_name": "Mometasone",
+    "item_count": 19,
+    "brands": "Elocon; Novasone; Zatamil; GLENMARK MOMETASONE,Novasone; Elocon Alcohol Free; GLENMARK MOMETASONE Alcohol Free,Elocon; Novasone; Zatamil,Elocon Alcohol Free,Elocon",
+    "copayment": "25.00",
+    "atc_category": "mometasone"
+  },
+  {
+    "drug_name": "Nusinersen",
+    "item_count": 19,
+    "brands": "Spinraza",
+    "copayment": "25.00",
+    "atc_category": "nusinersen"
+  },
+  {
+    "drug_name": "Budesonide",
+    "item_count": 18,
+    "brands": "Budenofalk,Entocort,Jorveza,Pulmicort Turbuhaler,Pulmicort Respules",
+    "copayment": "25.00",
+    "atc_category": "budesonide"
+  },
+  {
+    "drug_name": "Cabozantinib",
+    "item_count": 18,
+    "brands": "Cabometyx",
+    "copayment": "25.00",
+    "atc_category": "cabozantinib"
+  },
+  {
+    "drug_name": "Clozapine",
+    "item_count": 18,
+    "brands": "Clopine 200; Clozitor,Clozaril 25; Clopine 25; Clozitor,Clopine 50; Clozitor,Clopine Suspension; Versacloz,Clozaril 100; Clopine 100; Clozitor",
+    "copayment": "25.00",
+    "atc_category": "clozapine"
+  },
+  {
+    "drug_name": "Durvalumab",
+    "item_count": 18,
+    "brands": "Imfinzi",
+    "copayment": "25.00",
+    "atc_category": "durvalumab"
+  },
+  {
+    "drug_name": "Esketamine",
+    "item_count": 18,
+    "brands": "Spravato",
+    "copayment": "25.00",
+    "atc_category": "esketamine"
+  },
+  {
+    "drug_name": "Lansoprazole",
+    "item_count": 18,
+    "brands": "Zopral; APO-Lansoprazole; Lanzopran,Zoton FasTabs; Zopral ODT; Lansoprazole ODT GH; APO-Lansoprazole ODT,Zopral",
+    "copayment": "25.00",
+    "atc_category": "lansoprazole"
+  },
+  {
+    "drug_name": "Oxycodone + naloxone",
+    "item_count": 18,
+    "brands": "ARX-Oxycodone/Naloxone 10/5; Targin 10/5mg",
+    "copayment": "25.00",
+    "atc_category": "oxycodone and naloxone"
+  },
+  {
+    "drug_name": "Phenoxymethylpenicillin",
+    "item_count": 18,
+    "brands": "Cilicaine VK; LPV,Aspecillin VK,Cilicaine V,Phenoxymethylpenicillin-AFT",
+    "copayment": "25.00",
+    "atc_category": "phenoxymethylpenicillin"
+  },
+  {
+    "drug_name": "Amoxicillin",
+    "item_count": 17,
+    "brands": "AMILOXYN; Blooms The Chemist Amoxicillin; AMOXICILLIN-WGR; APO-Amoxycillin; Amoxycillin Sandoz,AMILOXYN; APO-Amoxycillin; Amoxil; Alphamox 250; Cilamox,Maxamox; Amoxycillin Sandoz,APO-Amoxycillin; Amoxycillin Sandoz; Amoxil,APO-Amoxycillin; AMOXICILLIN-WGR; Amoxycillin Sandoz; Amoxil Forte,Amoxil,Maxamox",
+    "copayment": "25.00",
+    "atc_category": "amoxicillin"
+  },
+  {
+    "drug_name": "Azacitidine",
+    "item_count": 17,
+    "brands": "Azacitidine Accord; Azacitidine Dr.Reddy''s; Azacitidine Juno; Azacitidine MSN; Azacitidine Sandoz,Onureg",
+    "copayment": "25.00",
+    "atc_category": "azacitidine"
+  },
+  {
+    "drug_name": "Dabrafenib",
+    "item_count": 17,
+    "brands": "Tafinlar",
+    "copayment": "25.00",
+    "atc_category": "dabrafenib"
+  },
+  {
+    "drug_name": "Ondansetron",
+    "item_count": 17,
+    "brands": "Zofran; Ondansetron-DRLA; Ondansetron SZ; Zotren 4; APX-Ondansetron,Zofran; Ondansetron-DRLA; Ondansetron SZ; Zotren 8; APX-Ondansetron,Ondansetron ODT-DRLA; Ondansetron SZ ODT; Zotren ODT; APX-Ondansetron ODT; ONDANSETRON ODT-WGR,Ondansetron ODT-DRLA; Ondansetron SZ ODT; Zotren ODT; APX-Ondansetron ODT; Ondansetron ODT Viatris,Zofran syrup 50 mL; ONDANSETRON-AFT,Zofran Zydis",
+    "copayment": "25.00",
+    "atc_category": "ondansetron"
+  },
+  {
+    "drug_name": "Rivaroxaban",
+    "item_count": 17,
+    "brands": "Rivaroxaban Dr.Reddy''s; iXarola; Rivaroxaban Sandoz; Rivoxa; Rivaroxaban-Teva,Xarelto; RIVOXA; Rivaroxaban-Teva; Rivaroxaban Lupin; APO-Rivaroxaban,Xarelto; Rivaroxaban Dr.Reddy''s; iXarola; Rivaroxaban Sandoz; Rivoxa,Relaban",
+    "copayment": "25.00",
+    "atc_category": "rivaroxaban"
+  },
+  {
+    "drug_name": "Amlodipine + atorvastatin",
+    "item_count": 16,
+    "brands": "Cadivast 10/20; Caduet 10/20,Cadivast 5/40; Caduet 5/40,Cadivast 10/10; Caduet 10/10,Cadivast 10/40; Caduet 10/40,Cadivast 5/20,Cadivast 5/10,Cadivast 5/80; Caduet 5/80,Cadivast 10/80; Caduet 10/80",
+    "copayment": "25.00",
+    "atc_category": "atorvastatin and amlodipine"
+  },
+  {
+    "drug_name": "Desmopressin",
+    "item_count": 16,
+    "brands": "Minirin,Minirin Melt,Desmomed,Desmopressin ADVZ",
+    "copayment": "25.00",
+    "atc_category": "desmopressin"
+  },
+  {
+    "drug_name": "Eltrombopag",
+    "item_count": 16,
+    "brands": "Revolade",
+    "copayment": "25.00",
+    "atc_category": "eltrombopag"
+  },
+  {
+    "drug_name": "Levodopa + benserazide",
+    "item_count": 16,
+    "brands": "Madopar Rapid 62.5,Madopar HBS,Madopar 62.5,Madopar,Madopar 125,Madopar Rapid 125",
+    "copayment": "25.00",
+    "atc_category": "levodopa and decarboxylase inhibitor"
+  },
+  {
+    "drug_name": "Obinutuzumab",
+    "item_count": 16,
+    "brands": "Gazyva",
+    "copayment": "25.00",
+    "atc_category": "obinutuzumab"
+  },
+  {
+    "drug_name": "Pantoprazole",
+    "item_count": 16,
+    "brands": "Somac,Somac; APO-Pantoprazole; Sozol; Pantoprazole Sandoz; Salpraz,Somac; APO-Pantoprazole; Pantoprazole Sandoz; Salpraz; Ozpan",
+    "copayment": "25.00",
+    "atc_category": "pantoprazole"
+  },
+  {
+    "drug_name": "Pomalidomide",
+    "item_count": 16,
+    "brands": "Pomolide; Pomalidomide Sandoz",
+    "copayment": "25.00",
+    "atc_category": "pomalidomide"
+  },
+  {
+    "drug_name": "Ramipril",
+    "item_count": 16,
+    "brands": "Ramipril Sandoz; Tritace; APO-Ramipril; Ramipril Viatris; RAMIPRIL TABS-WGR,Tryzan Caps 2.5; APO-Ramipril,Tritace 10 mg; Ramipril Sandoz; Prilace; Tryzan Caps 10; APO-Ramipril,Tryzan Caps 1.25,Tritace 2.5 mg; Ramipril Winthrop; Ramipril Sandoz; Prilace; APO-Ramipril,Tritace 5 mg; Ramipril Winthrop; Ramipril Sandoz; Prilace; APO-Ramipril,Tryzan Caps 5; APO-Ramipril,Tritace 1.25 mg; Ramipril Winthrop; Ramipril Sandoz; Prilace; Ramipril Viatris",
+    "copayment": "25.00",
+    "atc_category": "ramipril"
+  },
+  {
+    "drug_name": "Ranibizumab",
+    "item_count": 16,
+    "brands": "Lucentis",
+    "copayment": "25.00",
+    "atc_category": "ranibizumab"
+  },
+  {
+    "drug_name": "Sirolimus",
+    "item_count": 16,
+    "brands": "Rapamune",
+    "copayment": "25.00",
+    "atc_category": "sirolimus"
+  },
+  {
+    "drug_name": "amino acid formula with vitamins and minerals without phenylalanine",
+    "item_count": 16,
+    "brands": "PKU express 15,PKU Lophlex LQ 20,XP Maxamum,PKU Lophlex Sensation 20,PKU squeezie",
+    "copayment": "25.00",
+    "atc_category": "Other combinations of nutrients"
+  },
+  {
+    "drug_name": "bimekizumab",
+    "item_count": 16,
+    "brands": "Bimzelx",
+    "copayment": "25.00",
+    "atc_category": "bimekizumab"
+  },
+  {
+    "drug_name": "epoetin lambda",
+    "item_count": 16,
+    "brands": "Novicrit",
+    "copayment": "25.00",
+    "atc_category": "erythropoietin"
+  },
+  {
+    "drug_name": "Carbamazepine",
+    "item_count": 15,
+    "brands": "Tegretol Liquid,Tegretol 200; AVLOIRE,Tegretol 100; AVLOIRE,Tegretol CR 400,Tegretol CR 200",
+    "copayment": "25.00",
+    "atc_category": "carbamazepine"
+  },
+  {
+    "drug_name": "Cinacalcet",
+    "item_count": 15,
+    "brands": "Pharmacor Cinacalcet; Cinacalcet Viatris",
+    "copayment": "25.00",
+    "atc_category": "cinacalcet"
+  },
+  {
+    "drug_name": "Olanzapine",
+    "item_count": 15,
+    "brands": "APO-Olanzapine ODT; Olanzapine Sandoz ODT 5; PRYZEX ODT; Zypine ODT; OLANZAPINE ODT-WGR,APO-Olanzapine ODT; Olanzapine Sandoz ODT 10; PRYZEX ODT; Zypine ODT; OLANZAPINE ODT-WGR,APO-Olanzapine ODT; Olanzapine Sandoz ODT 15; PRYZEX ODT; Zypine ODT; OLANZAPINE ODT-WGR,APO-Olanzapine ODT; Olanzapine Sandoz ODT 20; PRYZEX ODT; Zypine ODT; OLANZAPINE ODT-WGR,Zyprexa; APO-OLANZAPINE; Zypine; Ozin 2.5; Olanzapine RBX,Zyprexa; APO-OLANZAPINE; Zypine; Ozin 5; Olanzapine RBX,Zyprexa; APO-OLANZAPINE; Zypine; Ozin 7.5; Olanzapine RBX,Zyprexa; APO-OLANZAPINE; Zypine; Ozin 10; Olanzapine RBX,Zyprexa Zydis,Zyprexa Relprevv",
+    "copayment": "25.00",
+    "atc_category": "olanzapine"
+  },
+  {
+    "drug_name": "Paracetamol",
+    "item_count": 15,
+    "brands": "PHARMACY CARE PARACETAMOL; Wagner Health Paracetamol; Paracetamol Sandoz Pharma; Febridol; Paracetamol (Sandoz),Osteomol 665 Paracetamol; APOHEALTH Osteo Relief Paracetamol 665 mg; Pharmacy Action Paracetamol Osteo 665; Parapane OSTEO; Pharmacy Action OSTEO Relief 665,Trust for Kids Paracetamol 6 to 12 years; Panamax 240 Elixir,Panadol",
+    "copayment": "25.00",
+    "atc_category": "paracetamol"
+  },
+  {
+    "drug_name": "Tiotropium",
+    "item_count": 15,
+    "brands": "Spiriva Respimat,Braltus,Spiriva",
+    "copayment": "25.00",
+    "atc_category": "tiotropium bromide"
+  },
+  {
+    "drug_name": "Tofacitinib",
+    "item_count": 15,
+    "brands": "Xeljanz",
+    "copayment": "25.00",
+    "atc_category": "tofacitinib"
+  },
+  {
+    "drug_name": "risedronate",
+    "item_count": 15,
+    "brands": "Actonel,Actonel EC,APO-Risedronate; Risedronate Sandoz; RISEDRONATE-WGR,Actonel Once-a-Month; APO-Risedronate",
+    "copayment": "25.00",
+    "atc_category": "risedronic acid"
+  },
+  {
+    "drug_name": "Cetuximab",
+    "item_count": 14,
+    "brands": "Erbitux",
+    "copayment": "25.00",
+    "atc_category": "cetuximab"
+  },
+  {
+    "drug_name": "Methoxy polyethylene glycol-epoetin beta",
+    "item_count": 14,
+    "brands": "Mircera",
+    "copayment": "25.00",
+    "atc_category": "methoxy polyethylene glycol-epoetin beta"
+  },
+  {
+    "drug_name": "Naproxen",
+    "item_count": 14,
+    "brands": "Proxen SR 750; Naprosyn SR750,Proxen SR 1000; Naprosyn SR1000,Phebra Naproxen Suspension,Naprosyn,Anaprox 550; Crysanal",
+    "copayment": "25.00",
+    "atc_category": "naproxen"
+  },
+  {
+    "drug_name": "Paliperidone",
+    "item_count": 14,
+    "brands": "Invega Trinza,Invega Hafyera,Invega Sustenna,Invega",
+    "copayment": "25.00",
+    "atc_category": "paliperidone"
+  }
+]
